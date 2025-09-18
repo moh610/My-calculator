@@ -56,11 +56,6 @@ class _MyCalculatriceState extends State<MyCalculatrice> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      // appBar: AppBar(
-      //   title: Text('MyCalculator',style: TextStyle(fontSize: 25,fontWeight: FontWeight.bold),),
-      //   backgroundColor: Colors.green,
-      //   actions: [Icon(Icons.more_vert)],
-      // ),
       body: Column(
         children: [
           Container(
